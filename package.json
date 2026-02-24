@@ -1,0 +1,12 @@
+{
+  "name": "rpg-arena-js",
+  "version": "1.0.0",
+  "description": "Mini engine de ranking e progressão de heróis em RPG",
+  "main": "src/cli/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli/index.js"
+  },
+  "author": "Danillo Martins",
+  "license": "MIT"
+}
